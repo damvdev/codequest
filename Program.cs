@@ -29,6 +29,7 @@ public class Program
             try
             {
                 op = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine(op!=3 ? "Error" : "Encert");
 
             }
             catch (FormatException)
